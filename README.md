@@ -1,64 +1,46 @@
-<h1 align='center'>HIREA APP</h1>
-  <p align="center">
-    <a href="link_deploy">View Demo</a>
-    ·
-    <a href="https://github.com/TeamHirea/Hirea-Project-Frontend/issues">Report Bug</a>
-    ·
-    <a href="https://github.com/TeamHirea/Hirea-Project-Frontendpulls">Request Feature</a>
-  </p>
+# Hirea
 
-![Image Banner](src/assets/images/bannerREADME.png)
+Hiring platform web app where companies find employees and job seekers find work.
 
-## About The Project
+**[Live demo](https://hirea.netlify.app/)**
 
-# Hirea is an app for company to find an employee and people to get a job.
+> The hosted API this demo depends on is currently offline, so data-driven screens may not load.
 
-## Built With
+Team project. My role: **Full-Stack Developer and Team Leader**.
 
-[![React](https://img.shields.io/badge/React-v17.0.2-blue)](https://github.com/facebook/react)
-[![Bootstrap](https://img.shields.io/badge/Bootstrap-v4.6.x-blue)](https://github.com/react-bootstrap/react-bootstrap)
+## Preview
 
-## Requirements
+<img src="src/assets/images/bannerREADME.png" alt="Hirea banner" width="800">
 
-1. <a href="https://nodejs.org/en/download/">Node Js</a>
-2. Node_modules `npm install` or `yarn install`
-3. Backend API HIREA APP [`here`](https://github.com/FazztrackWebClass/FazzPay-Backend)
+## Features
 
-## Getting Started
+- Separate sign up and sign in for job seekers and recruiters
+- Email verification and password reset
+- Job seeker profile with skills, experience and portfolio
+- Company profile and hiring flow
+- Chat inbox
 
-1. Download this Project or you can type `git clone https://github.com/TeamHirea/Hirea-Project-Frontend.git`
-2. Open app's directory in CMD or Terminal
-3. Type `npm install` or `yarn install`
-4. Add .env file at root folder project
+## Tech stack
 
-```sh
-REACT_APP_ENDPOINT = [Backend API]
+React 18, React Router, Redux, Axios, Bootstrap 5
+
+## Getting started
+
+```bash
+git clone https://github.com/billhikmah/Hirea-Project-Frontend.git
+cd Hirea-Project-Frontend
+npm install
+npm start
 ```
 
-5. Type `npm run serve`
+The API base URL is set in `src/utils/axios.js`.
 
-## Acknowledgements
+## Team
 
-- [Axios](https://www.npmjs.com/package/axios)
-- [React](https://reactjs.org/)
-- [React Bootstrap](https://react-bootstrap.github.io/)
-
-## License - untuk project individu
-
-© [Bill Hikmah](https://github.com/billhikmah/)
-© [Bonaventura Vito Gracias](https://github.com/graciasvito/)
-© [Dwiki Setyawan](https://github.com/setyawandwiki/)
-© [Irfan Alfiansyah](https://github.com/IrfanAlfiansyah/)
-© [M.Ridho Batubara](https://github.com/RidhoBeteer/)
-© [M.Fadila.D.R](https://github.com/fadildr/)
-© [Made Risza Kartika](https://github.com/maderisza574/)
-
-## Team - untuk project team
-
-> All Members of Default Team
-> | <a href="#" target="_blank">**Full-Stack Developer & Team Leader**</a> | <a href="#" target="_blank">**Back-End Developer**</a> | <a href="#" target="_blank">**Full-Stack Developer**</a> | <a href="#" target="_blank">**Front-End Developer**</a> | <a href="#" target="_blank">**Back-End Developer**</a> | <a href="#" target="_blank">**Front-End Developer**</a> | <a href="#" target="_blank">**Front-End Developer**</a> |
-> | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------: | :-----------------------------------------------------------------------------------------------------------------------------------------------------------------: | :-----------------------------------------------------------------------------------------------------------------------------------------------------------------: | :-----------------------------------------------------------------------------------------------------------------------------------------------------------------: |:-------------------------------------------------------------------------------------------------------------------------------------------------------------------: |
-> | [![Full-Stack Developer Image](https://avatars.githubusercontent.com/u/102822879?v=4)](https://github.com/billhikmah) | [![Back-End Developer Image](https://avatars.githubusercontent.com/u/88246152?v=4)](https://github.com/graciasvito) | [![Full-Stack Developer Image](https://avatars.githubusercontent.com/u/44898840?v=4)](https://github.com/setyawandwiki) | [![Front-End Developer Image](https://avatars.githubusercontent.com/u/102915785?v=4)](https://github.com/IrfanAlfiansyah) | [![Back-End Developer Image](https://avatars.githubusercontent.com/u/16524823?v=4)](https://github.com/RidhoBeteer) | [![Front-End Developer Image](https://avatars.githubusercontent.com/u/81840819?v=4)](https://github.com/fadildr) | [![Front-End Developer Image](https://avatars.githubusercontent.com/u/111334719?v=4)](https://github.com/maderisza574) |
-> | <a href="https://github.com/billhikmah/" target="_blank">`Bill Hikmah`</a> | <a href="https://github.com/graciasvito/" target="_blank">`Bonaventura Vito`</a> | <a href="https://github.com/setyawandwiki/" target="_blank">`Dwiki Setyawan`</a> | <a href="https://github.com/IrfanAlfiansyah/" target="_blank">`Irfan Alfiansyah`</a> | <a href="https://github.com/RidhoBeteer/" target="_blank">`M.Ridho Batubara`</a> | <a href="https://github.com/fadildr/" target="_blank">`M.Fadila.D.R`</a> | <a href="https://github.com/maderisza574/" target="_blank">`Made Risza`</a> |
-
----
+- [@billhikmah](https://github.com/billhikmah)
+- [@graciasvito](https://github.com/graciasvito)
+- [@setyawandwiki](https://github.com/setyawandwiki)
+- [@IrfanAlfiansyah](https://github.com/IrfanAlfiansyah)
+- [@RidhoBeteer](https://github.com/RidhoBeteer)
+- [@fadildr](https://github.com/fadildr)
+- [@maderisza574](https://github.com/maderisza574)
